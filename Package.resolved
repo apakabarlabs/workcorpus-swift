@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apakabarlabs/readalign-swift",
       "state" : {
-        "revision" : "bdc9f27e095ab115040b0aad918cfea838b23d2f",
-        "version" : "0.17.1"
+        "revision" : "c98c97c05743fe2e14cb6aa653b74e06956a0cf2",
+        "version" : "0.25.0"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apakabarlabs/readaloudkit-swift",
       "state" : {
-        "revision" : "709b53ad31872df5409a88319215dac98d3879f6",
-        "version" : "0.4.0"
+        "revision" : "acc6344e10a16d56b6a00a1639214dc98059344f",
+        "version" : "0.6.0"
       }
     },
     {
